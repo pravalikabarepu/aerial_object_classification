@@ -141,6 +141,16 @@ st.markdown(
         background-color: #70E1D8 !important;
         color: #000000 !important;
     }
+    /* Improve Streamlit alert text visibility */
+[data-testid="stAlert"] {
+    background-color: #1e3a5f !important;
+}
+
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span,
+[data-testid="stAlert"] div {
+    color: #ffffff !important;
+}
     </style>
     """,
     unsafe_allow_html=True
