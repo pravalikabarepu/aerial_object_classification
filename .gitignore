@@ -15,15 +15,23 @@ env/
 # Large datasets
 data/
 
+
 # Trained model files
-models/
-*.keras
+models/*
+!models/best_mobilenetv2.keras
 *.h5
-*.pt
 *.pth
 
 # YOLO training outputs
-runs/
+runs/*
+!runs/object_detection/
+runs/object_detection/*
+!runs/object_detection/bird_drone_yolov8n/
+runs/object_detection/bird_drone_yolov8n/*
+!runs/object_detection/bird_drone_yolov8n/weights/
+runs/object_detection/bird_drone_yolov8n/weights/*
+!runs/object_detection/bird_drone_yolov8n/weights/best.pt
+
 
 # Temporary files
 temp/
@@ -41,3 +49,5 @@ mlruns/
 # Python environment files
 .env
 .env.*
+# Original pretrained YOLO model
+yolov8n.pt

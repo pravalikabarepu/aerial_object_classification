@@ -1,3 +1,4 @@
+
 streamlit
 tensorflow
 numpy
@@ -6,3 +7,4 @@ Pillow
 scikit-learn
 matplotlib
 plotly
+ultralytics==8.4.220

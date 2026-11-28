@@ -2,7 +2,7 @@ import json
 import subprocess
 import tempfile
 from pathlib import Path
-
+import sys
 import numpy as np
 import pandas as pd
 import plotly.express as px
@@ -33,13 +33,18 @@ YOLO_MODEL_PATH = (
     / "best.pt"
 )
 
-YOLO_PYTHON = (
+LOCAL_YOLO_PYTHON = (
     Path.home()
     / "anaconda3"
     / "envs"
     / "yolo_env"
     / "python.exe"
 )
+
+if LOCAL_YOLO_PYTHON.exists():
+    YOLO_PYTHON = LOCAL_YOLO_PYTHON
+else:
+    YOLO_PYTHON = Path(sys.executable)
 
 
 # -----------------------------------------
