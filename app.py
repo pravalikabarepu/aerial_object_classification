@@ -152,10 +152,27 @@ st.markdown(
     box-shadow: none !important;
 }
 
-[data-testid="stAlert"] p,
-[data-testid="stAlert"] span,
-[data-testid="stAlert"] div {
+
+
+/* Remove white background from image uploader */
+[data-testid="stFileUploaderDropzone"] {
+    background-color: transparent !important;
+    background: transparent !important;
+    border: 1px dashed #64748b !important;
+}
+
+/* Make uploader text readable */
+[data-testid="stFileUploaderDropzone"] div,
+[data-testid="stFileUploaderDropzone span],
+[data-testid="stFileUploaderDropzone small] {
     color: #ffffff !important;
+}
+
+/* Style the upload button */
+[data-testid="stFileUploaderDropzone"] button {
+    background-color: #24364f !important;
+    color: #ffffff !important;
+    border: 1px solid #64748b !important;
 }
 
 
