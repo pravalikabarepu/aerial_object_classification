@@ -142,9 +142,22 @@ st.markdown(
         color: #000000 !important;
     }
     /* Improve Streamlit alert text visibility */
-[data-testid="stAlert"] {
-    background-color: #1e3a5f !important;
+
+/* Remove alert background and keep readable text */
+[data-testid="stAlert"],
+[data-testid="stAlert"] > div {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
 }
+
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span,
+[data-testid="stAlert"] div {
+    color: #ffffff !important;
+}
+
 
 [data-testid="stAlert"] p,
 [data-testid="stAlert"] span,
