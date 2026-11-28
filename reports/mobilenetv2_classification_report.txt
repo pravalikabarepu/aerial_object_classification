@@ -1,0 +1,15 @@
+Test Loss: 0.0543
+Test Accuracy: 96.74%
+
+              precision    recall  f1-score   support
+
+        Bird     0.9750    0.9669    0.9710       121
+       Drone     0.9579    0.9681    0.9630        94
+
+    accuracy                         0.9674       215
+   macro avg     0.9664    0.9675    0.9670       215
+weighted avg     0.9675    0.9674    0.9675       215
+
+Confusion Matrix:
+[[117   4]
+ [  3  91]]

@@ -1,0 +1,43 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Large datasets
+data/
+
+# Trained model files
+models/
+*.keras
+*.h5
+*.pt
+*.pth
+
+# YOLO training outputs
+runs/
+
+# Temporary files
+temp/
+tmp/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# MLflow tracking files
+mlflow.db
+mlruns/
+*.db
+
+# Python environment files
+.env
+.env.*

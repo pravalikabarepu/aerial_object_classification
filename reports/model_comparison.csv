@@ -1,0 +1,3 @@
+Model,Test Accuracy,Test Loss,Correct Predictions,Incorrect Predictions
+Custom CNN,80.47,0.4439,173,42
+MobileNetV2,96.74,0.0543,208,7
