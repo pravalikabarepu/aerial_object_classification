@@ -97,7 +97,7 @@ YOLOv8 was trained to detect and locate birds and drones using bounding boxes.
 
 MobileNetV2 achieved 16.27 percentage points higher test accuracy than the custom CNN on the evaluated classification test dataset.
 
-### 7. Streamlit Application
+## 7. Streamlit Application
 
 The Streamlit application provides an interactive interface with three sections:
 
@@ -105,7 +105,7 @@ The Streamlit application provides an interactive interface with three sections:
 2. **Image Classification:** Allows users to upload an image and classify it as Bird or Drone using the trained MobileNetV2 model.
 3. **Object Detection:** Uses the trained YOLOv8 model to identify birds and drones, draw bounding boxes, and display detection confidence.
 
-### 8. Project Structure
+## 8. Project Structure
 
 ```text
 aerial_object_classification/
@@ -143,14 +143,15 @@ aerial_object_classification/
 
 **Note:** The `data/`, `models/`, and `runs/` directories contain large datasets and trained model files. They are excluded from GitHub using `.gitignore`.
 
-### 9. Installation and Setup
+## 9. Installation and Setup
 
-**Prerequisites:**
+### Prerequisites
+
 - Python
 - Anaconda or Miniconda
 - Git
 
-Clone the repository:
+### Clone the Repository
 
 ```bash
 git clone https://github.com/pravalikabarepu/aerial_object_classification.git
@@ -162,7 +163,7 @@ Navigate to the project directory:
 cd aerial_object_classification
 ```
 
-Install the main application dependencies:
+### Install Main Application Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -170,67 +171,73 @@ pip install -r requirements.txt
 
 The main Streamlit application uses TensorFlow and other dependencies in the main Python environment.
 
-**YOLO environment:**
+### Set Up the YOLO Environment
 
 YOLO inference uses a separate Python environment with Python 3.11.
 
-Create and activate the environment:
+Create the environment:
 
 ```bash
 conda create -n yolo_env python=3.11 -y
+```
+
+Activate it:
+
+```bash
 conda activate yolo_env
 ```
 
-Install the YOLO dependencies:
+Install YOLO dependencies:
 
 ```bash
 pip install ultralytics
 ```
 
-The trained YOLOv8 weights and the classification model weights must be obtained separately and placed in their expected project directories.
+The trained YOLOv8 weights and classification model weights must be obtained separately and placed in their expected project directories.
 
 The datasets are also required if you want to reproduce model training and evaluation.
 
-### 10. Running
+## 10. Running the Application
+
 Activate the main environment:
 
+```bash
 conda activate base
+```
 
 Navigate to the project folder:
 
+```bash
 cd aerial_object_classification
+```
 
 Run the Streamlit application:
 
+```bash
 streamlit run app.py
+```
 
 The application will open in your default web browser.
 
-Important: The current local YOLO inference configuration uses a Windows-specific path to the yolo_env Python executable. Users on other computers or operating systems must update that configuration accordingly.
+**Important:** The current local YOLO inference configuration uses a Windows-specific path to the `yolo_env` Python executable. Users on other computers or operating systems must update that configuration accordingly.
 
-11. Limitations
+## 11. Limitations
 
-Model predictions depend on image quality, lighting, background, and object appearance.
+- Model predictions depend on image quality, lighting, background, and object appearance.
+- The models were evaluated using the available datasets; performance may differ on new real-world images.
+- Classification predicts one primary image class, whereas YOLOv8 identifies object locations using bounding boxes.
+- The trained models and datasets are not included in the GitHub repository and must be obtained separately.
+- Prediction confidence does not guarantee that every prediction is correct.
 
-The models were evaluated using the available datasets; performance may differ on new real-world images.
+## 12. Future Enhancements
 
-Classification predicts one primary image class, whereas YOLOv8 identifies object locations using bounding boxes.
+- Expand the dataset with more diverse bird and drone images.
+- Improve model generalization through additional training data.
+- Optimize inference speed.
+- Add support for video-based classification and detection.
+- Improve the deployment process for different operating systems.
 
-The trained models and datasets are not included in the GitHub repository and must be obtained separately.
-
-12. Future Enhancements
-
-Expand the dataset with more diverse bird and drone images.
-
-Improve model generalization through additional training data.
-
-Optimize inference speed.
-
-Add support for video-based classification and detection.
-
-Improve the deployment process for different operating systems.
-
-13. Conclusion
+## 13. Conclusion
 
 This project demonstrates the application of deep learning and computer vision to aerial image classification and object detection.
 
@@ -240,8 +247,10 @@ The Streamlit application combines these models into an interactive interface fo
 
 The project provides practical experience in dataset preparation, deep learning model development, transfer learning, object detection, model evaluation, and application development.
 
-14. Author
+## 14. Author
 
-Developed as an academic machine learning and computer vision project.
+**Developed as an academic machine learning and computer vision project.**
 
 GitHub: https://github.com/pravalikabarepu
+
+Project Repository
