@@ -154,33 +154,43 @@ st.markdown(
 
 
 
-/* Remove white background from image uploader */
+
+/* Streamlit file uploader - dark theme */
 [data-testid="stFileUploaderDropzone"] {
-    background-color: transparent !important;
-    background: transparent !important;
+    background: #1e293b !important;
+    background-color: #1e293b !important;
     border: 1px dashed #64748b !important;
+    border-radius: 12px !important;
 }
 
-/* Make uploader text readable */
-[data-testid="stFileUploaderDropzone"] div,
-[data-testid="stFileUploaderDropzone span],
-[data-testid="stFileUploaderDropzone small] {
-    color: #ffffff !important;
-}
-
-/* Style the upload button */
+/* Upload button */
 [data-testid="stFileUploaderDropzone"] button {
-    background-color: #24364f !important;
+    background: #263b55 !important;
+    background-color: #263b55 !important;
     color: #ffffff !important;
     border: 1px solid #64748b !important;
+    border-radius: 10px !important;
 }
 
-
-[data-testid="stAlert"] p,
-[data-testid="stAlert"] span,
-[data-testid="stAlert"] div {
+/* All text inside the uploader */
+[data-testid="stFileUploaderDropzone"] * {
     color: #ffffff !important;
 }
+
+/* Keep upload button dark */
+[data-testid="stFileUploaderDropzone"] button {
+    background: #263b55 !important;
+}
+
+/* File uploader information */
+[data-testid="stFileUploaderDropzoneInstructions"] {
+    color: #ffffff !important;
+}
+
+[data-testid="stFileUploaderDropzoneInstructions"] small {
+    color: #cbd5e1 !important;
+}
+
     </style>
     """,
     unsafe_allow_html=True
